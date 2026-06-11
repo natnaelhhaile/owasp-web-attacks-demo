@@ -81,40 +81,6 @@ Used to create:
 
 ---
 
-## Repository Structure
-
-```text
-web-application-security-labs/
-│
-├── methodology/
-│   └── security-testing-workflow.md
-│
-├── tools-used/
-│   ├── webgoat.md
-│   └── burpsuite.md
-│
-├── sql-injection/
-│   ├── screenshots/
-│   └── notes.md
-│
-├── xss/
-│   ├── screenshots/
-│   └── notes.md
-│
-├── csrf/
-│   ├── screenshots/
-│   └── notes.md
-│
-├── path-traversal/
-│   ├── screenshots/
-│   └── notes.md
-│
-└── report/
-    └── Web_App_Attacks_Report.pdf
-```
-
----
-
 ## Security Testing Methodology
 
 The exercises in this repository followed a structured testing process:
@@ -198,3 +164,9 @@ All activities documented in this repository were performed exclusively within i
 No testing was conducted against production systems, third-party applications, or unauthorized targets.
 
 The purpose of this project is educational and defensive in nature, with a focus on understanding vulnerabilities and improving security awareness.
+
+---
+
+## Author
+
+Natnael Haile
